@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_main">#F6F6FF</color>
+
+    <color name="color_main">#54488C</color>
+    <color name="transparent">#00000000</color>
+    <color name="gray_transparent">#1A747172</color>
+    <color name="gray">#747172</color>
+    <color name="divider">#D1CECF</color>
+    <color name="red">#DF1F45</color>
+
+    <color name="text_color_blue">#4D9EB2</color>
+    <color name="text_color_title">#0C2F38</color>
+
+    <color name="bottombar_background">#FFFFFF</color>
+    <color name ="selected">#0C2F38</color>
+    <color name="unselected">#4C9EB2</color>
+
+
+    <!--    ca-->
+    <color name="text_ca_1">#E6B7DC</color>
+    <color name="text_ca_2">#FFFFFF</color>
+    <color name="text_ca_3">#E96EE7</color>
+    <color name="text_ca_4">#73FD77</color>
+    <color name="text_ca_5">#4D9EB2</color>
+    <color name="text_ca_6">#D17BFE</color>
+    <color name="text_ca_7">#D17BFE</color>
+
+    <!--    thumb-->
+    <color name="strokeColorOn">#FFFFFF</color>
+    <color name="strokeColorOff">#4C9EB2</color>f
+    <color name="trackColorOn">#0C2F38</color>
+    <color name="trackColorOff">#FFFFFF</color>
+    <color name="thumbColorOn">#FFFFFF</color>
+    <color name="thumbColorOff">#4C9EB2</color>
+
+    <color name="background_btn">#0C2F38</color>
+    <color name="text_color">#4D9EB2</color>
+    <color name="dialog_color">#FFFFFF</color>
+
+    <color name="stroke_blue">#C6F3FA</color>
+    <color name="text_orange">#FF7411</color>
+    <color name="text_green">#4D9EB2</color>
+    <color name="text_green_light">#C6F3FA</color>
+
+    <color name="text_red">#DE4744</color>
+    <color name="orange_color">#FF7411</color>
+    <color name="blue_color">#4D9EB2</color>
+    <color name="pink_color">#FF9DF0</color>
+    <color name="green_color">#52B11F</color>
+
+    <color name="stroke_color">#B4C1D2</color>
+    <color name="yellow_color">#FFEB3B</color>
+    <color name="red_color">#FF0000</color>
+
+    <color name="bg_status_color">#B0F0FA</color>
+</resources>

@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Full Battery Alarm</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home">Home</string>
+    <string name="battery">Battery</string>
+    <string name="alert">Alerts</string>
+    <string name="info">Info</string>
+    <string name="setting">Settings</string>
+    <string name="charging_animation">Charging Animation</string>
+    <string name="charging_animation_desc">Make charging fun with animated visuals</string>
+    <string name="categories">Categories</string>
+    <string name="battery_temperature">Battery Temperature</string>
+    <string name="information">Information</string>
+    <string name="charging">Charging</string>
+    <string name="floating_widget">Floating Widget</string>
+    <string name="floating_widget_desc">Show the Battery Temperature</string>
+    <string name="battery_temperature_alert">Battery Temperature Alert</string>
+    <string name="set_temperature_for_the_alert">Set temperature for the Alert</string>
+    <string name="ring_alarm_at">Ring Alarm at</string>
+    <string name="ring_alarm_at_desc">>95 °F (Default)</string>
+    <string name="temperature_unit">Temperature Unit</string>
+    <string name="battery_information">Battery Information</string>
+    <string name="discharging">Discharging</string>
+    <string name="temperature_unit_desc">Tap to use degrees celsius</string>
+    <string name="notification_and_alarm">Notification and Alarm</string>
+    <string name="device_overheating">Device Overheating</string>
+    <string name="your_device_is_too_hot">Your device is too hot. Let it cool down to avoid damage</string>
+    <string name="turn_off_alarm">Turn off Alarm</string>
+    <string name="ChargerDisconnected">Charger Disconnected</string>
+    <string name="yourchargerwasdisconnected">Charging interrupted. The device may have been unplugged or encountered a power issue.</string>
+    <string name="low_battery_alerts">Low Battery Warning</string>
+    <string name="yourbatteryrunninglow">Your battery is running low. Please charge your device.</string>
+    <string name="full_battery_alerts">Battery Fully Charged</string>
+</resources>
